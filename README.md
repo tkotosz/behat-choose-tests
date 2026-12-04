@@ -1,5 +1,8 @@
 Behat-ChooseTestsExtension
 =========================
+
+> **No longer maintained.** This repository is archived and won't receive updates or accept issues and pull requests.
+
 [![License](https://poser.pugx.org/bex/behat-choose-tests/license)](https://packagist.org/packages/bex/behat-choose-tests)
 [![Latest Stable Version](https://poser.pugx.org/bex/behat-choose-tests/version)](https://packagist.org/packages/bex/behat-choose-tests)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/tkotosz/behat-choose-tests/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/tkotosz/behat-choose-tests/?branch=master)
